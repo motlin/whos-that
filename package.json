@@ -26,7 +26,7 @@
 	},
 	"devDependencies":
 	{
-		"@playwright/test": "1.65.1",
+		"@playwright/test": "1.65.2",
 		"@resvg/resvg-js": "^2.6.2",
 		"@types/node": "^26.6.11",
 		"fallow": "^3.49.0",
